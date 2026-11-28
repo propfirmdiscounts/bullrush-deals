@@ -1,6 +1,6 @@
 # BullRush Prop Discount Code, Deals History & Dataset
 
-As of November 2026, the verified BullRush Prop discount code is 7XTG8N — 5% OFF, which can be applied on the checkout page anytime. The newest is "50% Off $5K-$50K Evaluation Accounts: Challenge Pricing Structure".
+As of November 2026, the verified BullRush Prop discount code is 7XTG8N — 5% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday: 50% Off $5K-$50K Accounts".
 
 > BullRush is a multi participant trading and sports picking competition platform. Users from around the world compete in trading tournaments, sports picking competitions, and challenges for cash and other prizes.  Our trading  challenges are unique as we offer instant cash prizes to users who pass them, as well as offering the first and only prop trading firm that puts users on a path to being a verifiable A-book trader.
 >
@@ -9,7 +9,7 @@ As of November 2026, the verified BullRush Prop discount code is 7XTG8N — 5% O
 - Code: 7XTG8N
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-09-26
+- Last deal published: 2026-11-28
 - Trustpilot: [4.2/5 (82 reviews)](https://www.trustpilot.com/review/bullrush.com)
 - GitHub repository: [BullRush Prop Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/bullrush-deals)
 - Activate: [Activate BullRush Prop Discount Code](https://propfirmdiscount.com/go/bullrush)
@@ -17,14 +17,15 @@ As of November 2026, the verified BullRush Prop discount code is 7XTG8N — 5% O
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [BullRush Prop API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest BullRush Prop deal: 50% Off $5K-$50K Evaluation Accounts: Challenge Pricing Structure
+## Latest BullRush Prop deal: Black Friday: 50% Off $5K-$50K Accounts
 
-- Published: 2026-09-26
-- Offer ends: Ended
+- Published: 2026-11-28
+- Offer ends: 2026-11-29
 - Offer: 50% off
-- Scope: $5K Accounts, $10K Accounts, $25K Accounts, $50K Accounts, Evaluation Accounts
+- Event: Black Friday
+- Scope: $5K, $10K, $25K And $50K Accounts
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [BullRush Prop Deal Page](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-50-off-5k-50k-accounts/)
+- Deal page: [BullRush Prop Deal Page](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/)
 
 ## BullRush Prop Discount Code & Deals History FAQ
 
@@ -38,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current BullRush Prop deal?**
 
-**50% Off $5K-$50K Evaluation Accounts: Challenge Pricing Structure** — published 2026-09-26. Offer ends: Ended. The offer is 50% off.
+**Black Friday: 50% Off $5K-$50K Accounts** — published 2026-11-28. Offer ends: 2026-11-29. The offer is 50% off.
 
 ---
 
 ## BullRush Prop Deals History
 
-Total deals tracked: **8**
+Total deals tracked: **9**
 
-### 2026 (2 deals)
+### 2026 (3 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-28 | BullRush Prop: Black Friday: 50% Off $5K-$50K Accounts | 50% off | 2026-11-29 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/) |
 | 2026-09-26 | BullRush Prop: 50% Off $5K-$50K Evaluation Accounts: Challenge Pricing Structure | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-50-off-5k-50k-accounts/) |
 | 2026-02-10 | BullRush Prop: 50% Off Entry Fee for $5K to $50K Evaluations | 50% off | Ended | Valentine's Day | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-valentines-day-50-off/) |
 
