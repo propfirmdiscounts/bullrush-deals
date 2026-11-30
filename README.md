@@ -20,7 +20,7 @@ As of November 2026, the verified BullRush Prop discount code is 7XTG8N — 5% O
 ## Latest BullRush Prop deal: Black Friday: 50% Off $5K-$50K Accounts
 
 - Published: 2026-11-28
-- Offer ends: 2026-11-29
+- Offer ends: 2026-11-29 (ended)
 - Offer: 50% off
 - Event: Black Friday
 - Scope: $5K, $10K, $25K And $50K Accounts
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current BullRush Prop deal?**
 
-**Black Friday: 50% Off $5K-$50K Accounts** — published 2026-11-28. Offer ends: 2026-11-29. The offer is 50% off.
+**Black Friday: 50% Off $5K-$50K Accounts** — published 2026-11-28. Offer ends: 2026-11-29 (ended). The offer is 50% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **9**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-28 | BullRush Prop: Black Friday: 50% Off $5K-$50K Accounts | 50% off | 2026-11-29 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/) |
+| 2026-11-28 | BullRush Prop: Black Friday: 50% Off $5K-$50K Accounts | 50% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/) |
 | 2026-09-26 | BullRush Prop: 50% Off $5K-$50K Evaluation Accounts: Challenge Pricing Structure | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-50-off-5k-50k-accounts/) |
 | 2026-02-10 | BullRush Prop: 50% Off Entry Fee for $5K to $50K Evaluations | 50% off | Ended | Valentine's Day | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-valentines-day-50-off/) |
 
