@@ -1,6 +1,6 @@
 # BullRush Prop Discount Code, Deals History & Dataset
 
-As of November 2026, the verified BullRush Prop discount code is 7XTG8N — 5% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday: 50% Off $5K-$50K Accounts".
+As of December 2026, the verified BullRush Prop discount code is 7XTG8N — 5% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday: 50% Off $5K-$50K Accounts".
 
 > BullRush is a multi participant trading and sports picking competition platform. Users from around the world compete in trading tournaments, sports picking competitions, and challenges for cash and other prizes.  Our trading  challenges are unique as we offer instant cash prizes to users who pass them, as well as offering the first and only prop trading firm that puts users on a path to being a verifiable A-book trader.
 >
