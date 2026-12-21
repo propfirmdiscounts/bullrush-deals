@@ -2,7 +2,7 @@
 
 As of December 2026, the verified BullRush Prop discount code is 7XTG8N — 5% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday: 50% Off $5K-$50K Accounts".
 
-> BullRush Prop spans Forex/CFD, crypto, stocks and futures, and this profile organises that range with company information, contact details, trader reviews and official regular fees by market, account type and size. Two-step and three-step assessments, one-step crypto Classic, Pro and Turbo challenges, an equities route and futures evaluations each carry profit target, drawdown, consistency and payout rules for comparison. Current deals and discount codes are listed on the separate BullRush Prop deals page.
+> BullRush is a multi participant trading and sports picking competition platform. Users from around the world compete in trading tournaments, sports picking competitions, and challenges for cash and other prizes.  Our trading  challenges are unique as we offer instant cash prizes to users who pass them, as well as offering the first and only prop trading firm that puts users on a path to being a verifiable A-book trader.
 >
 > — BullRush Prop, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/bullrush.com)
 
