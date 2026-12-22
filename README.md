@@ -1,6 +1,6 @@
 # BullRush Prop Discount Code, Deals History & Dataset
 
-As of December 2026, the verified BullRush Prop discount code is 7XTG8N — 5% OFF, which can be applied on the checkout page anytime. The newest is "Black Friday: 50% Off $5K-$50K Accounts".
+As of December 2026, the verified BullRush Prop discount code is 7XTG8N — 5% OFF, which can be applied on the checkout page anytime. The newest is "Christmas 70% Off $5K-$100K".
 
 > BullRush is a multi participant trading and sports picking competition platform. Users from around the world compete in trading tournaments, sports picking competitions, and challenges for cash and other prizes.  Our trading  challenges are unique as we offer instant cash prizes to users who pass them, as well as offering the first and only prop trading firm that puts users on a path to being a verifiable A-book trader.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified BullRush Prop discount code is 7XTG8N — 5% O
 - Code: 7XTG8N
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-28
+- Last deal published: 2026-12-22
 - Trustpilot: [4.2/5 (82 reviews)](https://www.trustpilot.com/review/bullrush.com)
 - GitHub repository: [BullRush Prop Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/bullrush-deals)
 - Activate: [Activate BullRush Prop Discount Code](https://propfirmdiscount.com/go/bullrush)
@@ -17,15 +17,15 @@ As of December 2026, the verified BullRush Prop discount code is 7XTG8N — 5% O
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [BullRush Prop API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest BullRush Prop deal: Black Friday: 50% Off $5K-$50K Accounts
+## Latest BullRush Prop deal: Christmas 70% Off $5K-$100K
 
-- Published: 2026-11-28
-- Offer ends: 2026-11-29 (ended)
-- Offer: 50% off
-- Event: Black Friday
-- Scope: $5K, $10K, $25K And $50K Accounts
+- Published: 2026-12-22
+- Offer ends: 2027-01-01
+- Offer: 70% off
+- Event: Christmas
+- Scope: Prop Challenges $5K-$100K
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [BullRush Prop Deal Page](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/)
+- Deal page: [BullRush Prop Deal Page](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-christmas-70-off-prop-challenges/)
 
 ## BullRush Prop Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current BullRush Prop deal?**
 
-**Black Friday: 50% Off $5K-$50K Accounts** — published 2026-11-28. Offer ends: 2026-11-29 (ended). The offer is 50% off.
+**Christmas 70% Off $5K-$100K** — published 2026-12-22. Offer ends: 2027-01-01. The offer is 70% off.
 
 ---
 
 ## BullRush Prop Deals History
 
-Total deals tracked: **9**
+Total deals tracked: **10**
 
-### 2026 (3 deals)
+### 2026 (4 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-22 | BullRush Prop: Christmas 70% Off $5K-$100K | 70% off | 2027-01-01 | Christmas | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-christmas-70-off-prop-challenges/) |
 | 2026-11-28 | BullRush Prop: Black Friday: 50% Off $5K-$50K Accounts | 50% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-black-friday-50-off-accounts/) |
 | 2026-09-26 | BullRush Prop: 50% Off $5K-$50K Evaluation Accounts: Challenge Pricing Structure | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-50-off-5k-50k-accounts/) |
 | 2026-02-10 | BullRush Prop: 50% Off Entry Fee for $5K to $50K Evaluations | 50% off | Ended | Valentine's Day | [View Deal](https://propfirmdiscount.com/deals/bullrush/bullrush-prop-valentines-day-50-off/) |

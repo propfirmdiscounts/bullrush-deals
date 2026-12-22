@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14004,
+    "title": "Christmas 70% Off $5K-$100K",
+    "offer_type": "coupon",
+    "discount_value": "70%",
+    "scope": [
+      "Prop Challenges $5K-$100K"
+    ],
+    "date_published": "2026-12-22",
+    "date_exp": "2027-01-01",
+    "event": "Christmas",
+    "last_verified": "2026-12-22",
+    "post_url": "https://propfirmdiscount.com/deals/bullrush/bullrush-prop-christmas-70-off-prop-challenges/",
+    "prop_firm": "BullRush Prop",
+    "prop_firm_slug": "bullrush",
+    "standing_code": "7XTG8N",
+    "standing_discount": "5%",
+    "activation_link": "https://propfirmdiscount.com/go/bullrush",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/bullrush/"
+  },
+  {
     "deal_id": 13508,
     "title": "Black Friday: 50% Off $5K-$50K Accounts",
     "offer_type": "coupon",
